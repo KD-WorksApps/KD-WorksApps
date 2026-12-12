@@ -45,7 +45,7 @@
       <p><code>Google Play — Kapalı Test (v4.1.3)</code></p>
       <br />
       <p><strong>Gizlilik Politikası</strong></p>
-      <p><a href="https://kd-worksapps.github.io/">Politikayı Görüntüle →</a></p>
+      <p><a href="https://kd-worksapps.github.io](https://kd-worksapps.github.io/kaclazim-privacy.html/">Politikayı Görüntüle →</a></p>
     </td>
   </tr>
 </table>
