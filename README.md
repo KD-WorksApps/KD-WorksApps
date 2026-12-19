@@ -15,7 +15,7 @@
 
 ### Vizyonumuz / About KDWorks
 
-**KDWorks**, günlük hayatı ve akademik planlamayı kolaylaştıran; zorunlu hesap açtırmayan, buluta veri toplamayan ve karanlık mod estetiğini akıcı etkileşimlerle birleştiren bağımsız bir uygulama stüdyosudur.
+**KDWorks**, günlük hayatı ve akademik planlamayı kolaylaştıran; zorunlu hesap açtırmayan, buluta veri toplamayan ve modern arayüz estetiğini akıcı etkileşimlerle birleştiren bağımsız bir uygulama stüdyosudur.
 
 - **Yerel & Güvenli (Local-First):** Tüm kullanıcı verileri cihaz üzerinde yerel olarak saklanır ve kullanıcı kontrolündeki JSON yedekleriyle taşınabilir.
 - **Sade Arayüz (Minimalist UX):** Karmaşık menüler yerine tek elle kullanıma uygun, odaklanmış ve hızlı ekranlar.
