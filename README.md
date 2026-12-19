@@ -42,7 +42,11 @@
     </td>
     <td width="35%" valign="middle" align="center">
       <p><strong>Durum / Status</strong></p>
-      <p><code>Google Play — Kapalı Test (v4.1.3)</code></p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.kagan.kaclazim" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.shields.io/badge/Google%20Play-Yayında%20(v4.2.0)-76192C?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play'de Yayında" />
+        </a>
+      </p>
       <br />
       <p><strong>Gizlilik Politikası</strong></p>
       <p><a href="https://kd-worksapps.github.io/kaclazim-privacy.html" target="_blank" rel="noopener noreferrer">Politikayı Görüntüle →</a></p>
